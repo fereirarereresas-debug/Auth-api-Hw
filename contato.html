@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-page="contato">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contato — FiveProjects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <div class="logo-3d glow">
+        <span class="logo-f">F</span><span>ive</span><span class="logo-p">P</span><span>rojects</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html" class="active">Contato</a>
+      <a class="btn btn-outline neon" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container narrow">
+        <h1 class="section-title glow">Contato</h1>
+        <p class="lead animate-in">Fale com a gente ou junte-se ao nosso Discord.</p>
+
+        <form id="contact-form" class="card form animate-in" novalidate>
+          <div class="form-row">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" required placeholder="Seu nome" />
+          </div>
+          <div class="form-row">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required placeholder="seu@email.com" />
+          </div>
+          <div class="form-row">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Escreva sua mensagem"></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary neon">Enviar Mensagem</button>
+            <a class="btn btn-ghost neon" target="_blank" rel="noopener" href="https://discord.gg/eCxwCsMMD3">Entrar no Discord</a>
+          </div>
+        </form>
+
+        <div class="contact-icons animate-in">
+          <a class="icon-btn glow" href="mailto:contato@fiveprojects.dev" aria-label="E-mail">✉️</a>
+          <a class="icon-btn glow" href="https://github.com/fereirarereresas-debug" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+          <a class="icon-btn glow" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener" aria-label="Discord">💬</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-discord glow" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener">
+    <span>Discord</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FiveProjects.</p>
+    </div>
+  </footer>
+
+  <script src="js/particles.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

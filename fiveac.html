@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-page="fiveac">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FiveAC — FiveProjects</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <div class="logo-3d glow">
+        <span class="logo-f">F</span><span>ive</span><span class="logo-p">P</span><span>rojects</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html" class="active">Projetos</a>
+      <a href="contato.html">Contato</a>
+      <a class="btn btn-outline neon" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section hero-small gradient">
+      <div class="container narrow">
+        <h1 class="section-title glow float-up">FiveAC</h1>
+        <p class="lead animate-in">
+          O FiveAC é um sistema experimental de detecção de anomalias, desenvolvido como parte das pesquisas do FiveProjects em segurança digital ética.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid features">
+        <article class="feature card tilt animate-in" data-tilt>
+          <div class="icon">🧠</div>
+          <h3>Inteligência de Detecção</h3>
+          <p>Modelagem de padrões e sinais comportamentais para identificar atividades anômalas com precisão.</p>
+        </article>
+
+        <article class="feature card tilt animate-in" data-tilt>
+          <div class="icon">⚙️</div>
+          <h3>Eficiência e Performance</h3>
+          <p>Baixo impacto em recursos, execução otimizada e arquitetura modular para ajustes finos.</p>
+        </article>
+
+        <article class="feature card tilt animate-in" data-tilt>
+          <div class="icon">🔍</div>
+          <h3>Monitoramento Ético</h3>
+          <p>Respeito à privacidade e conformidade com boas práticas de segurança e transparência.</p>
+        </article>
+      </div>
+
+      <div class="center">
+        <a class="btn btn-ghost neon" href="projetos.html">Voltar aos Projetos</a>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-discord glow" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener">
+    <span>Discord</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FiveProjects.</p>
+    </div>
+  </footer>
+
+  <script src="js/particles.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FiveProjects — inovação, segurança e sustentabilidade digital</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="theme-color" content="#007BFF">
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="FiveProjects Home">
+      <div class="logo-3d glow">
+        <span class="logo-f">F</span><span>ive</span><span class="logo-p">P</span><span>rojects</span>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="index.html" class="active">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="projetos.html">Projetos</a>
+      <a href="contato.html">Contato</a>
+      <a class="btn btn-outline neon" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-logo tilt" data-tilt>
+          <div class="logo-ring glow"></div>
+          <div class="logo-core glow"></div>
+        </div>
+        <h1 class="title glow" id="typewriter" data-text="FiveProjects — inovação, segurança e sustentabilidade digital.">FiveProjects — inovação, segurança e sustentabilidade digital.</h1>
+
+        <p class="subtitle">Construindo soluções éticas, eficientes e inteligentes para um futuro sustentável.</p>
+
+        <div class="cta">
+          <a href="#projetos" class="btn btn-primary neon">Conheça nossos projetos</a>
+          <a href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener" class="btn btn-ghost neon">Entrar no Discord</a>
+        </div>
+      </div>
+      <div class="hero-shadow"></div>
+    </section>
+
+    <section id="projetos" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title glow">Projetos em destaque</h2>
+        <div class="grid cards">
+          <article class="card project tilt animate-in" data-tilt>
+            <h3>FiveAC</h3>
+            <p>Sistema experimental de detecção de anomalias (anticheat) com foco em segurança ética.</p>
+            <div class="card-actions">
+              <a class="btn btn-primary neon" href="fiveac.html">Saiba Mais</a>
+            </div>
+          </article>
+
+          <article class="card project tilt animate-in" data-tilt>
+            <h3>FiveAPI</h3>
+            <p>API modular e extensível para integrações rápidas e seguras.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline neon" href="projetos.html#fiveapi">Saiba Mais</a>
+            </div>
+          </article>
+
+          <article class="card project tilt animate-in" data-tilt>
+            <h3>FiveGuard</h3>
+            <p>Monitoramento inteligente e proativo de ambientes digitais.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline neon" href="projetos.html#fiveguard">Saiba Mais</a>
+            </div>
+          </article>
+
+          <article class="card project tilt animate-in" data-tilt>
+            <h3>FiveCloud</h3>
+            <p>Armazenamento distribuído com foco em eficiência e sustentabilidade.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline neon" href="projetos.html#fivecloud">Saiba Mais</a>
+            </div>
+          </article>
+        </div>
+        <div class="center">
+          <a href="projetos.html" class="btn btn-ghost neon">Ver todos os projetos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-discord glow" href="https://discord.gg/eCxwCsMMD3" target="_blank" rel="noopener" aria-label="Entrar no Discord">
+    <span>Discord</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> FiveProjects. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/particles.js"></script>
+  <script src="js/effects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
